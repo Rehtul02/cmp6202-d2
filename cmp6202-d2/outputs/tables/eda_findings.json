@@ -1,0 +1,271 @@
+{
+  "integrity_full": {
+    "n_rows": 4521,
+    "n_features": 15,
+    "explicit_missing": 0,
+    "duplicate_rows": 0,
+    "unknown_counts": {
+      "job": 38,
+      "education": 187,
+      "contact": 1324,
+      "poutcome": 3705
+    },
+    "pdays_sentinel_-1": 3705,
+    "poutcome_unknown_iff_never_contacted": true,
+    "negative_balance": 366,
+    "positive_rate": 0.11523999115239991,
+    "contact_unknown_in_may_jun": 0.959214501510574,
+    "rows_with_any_unknown": 1457
+  },
+  "integrity_train": {
+    "n_rows": 3616,
+    "n_features": 15,
+    "explicit_missing": 0,
+    "duplicate_rows": 0,
+    "unknown_counts": {
+      "job": 28,
+      "education": 150,
+      "contact": 1050,
+      "poutcome": 2947
+    },
+    "pdays_sentinel_-1": 2947,
+    "poutcome_unknown_iff_never_contacted": true,
+    "negative_balance": 302,
+    "positive_rate": 0.115320796460177,
+    "contact_unknown_in_may_jun": 0.9561904761904761,
+    "rows_with_any_unknown": 1156
+  },
+  "missing_audit": [
+    {
+      "column": "job",
+      "unknown_n": 28,
+      "unknown_pct": 0.77,
+      "rate_if_unknown": 21.43,
+      "rate_if_known": 11.45
+    },
+    {
+      "column": "education",
+      "unknown_n": 150,
+      "unknown_pct": 4.15,
+      "rate_if_unknown": 10.67,
+      "rate_if_known": 11.57
+    },
+    {
+      "column": "contact",
+      "unknown_n": 1050,
+      "unknown_pct": 29.04,
+      "rate_if_unknown": 4.67,
+      "rate_if_known": 14.34
+    },
+    {
+      "column": "poutcome",
+      "unknown_n": 2947,
+      "unknown_pct": 81.5,
+      "rate_if_unknown": 9.09,
+      "rate_if_known": 22.27
+    },
+    {
+      "column": "pdays (= -1)",
+      "unknown_n": 2947,
+      "unknown_pct": 81.5,
+      "rate_if_unknown": 9.09,
+      "rate_if_known": 22.27
+    }
+  ],
+  "contact_unknown_may_jun_share_train": 0.9561904761904761,
+  "skew": {
+    "age": 0.69,
+    "balance": 4.66,
+    "day": 0.07,
+    "campaign": 4.91,
+    "pdays": 2.71,
+    "previous": 5.76
+  },
+  "iqr_outliers": {
+    "age": 40,
+    "balance": 405,
+    "day": 0,
+    "campaign": 255,
+    "pdays": 669,
+    "previous": 669
+  },
+  "negative_balance_train": 302,
+  "balance_outlier_rate": [
+    403,
+    0.15384615384615385,
+    0.11048863990040461
+  ],
+  "campaign_gt10": [
+    101,
+    0.039603960396039604
+  ],
+  "associations": [
+    [
+      "poutcome",
+      "Cramer's V",
+      0.2937,
+      0.0
+    ],
+    [
+      "month",
+      "Cramer's V",
+      0.2496,
+      0.0
+    ],
+    [
+      "previous",
+      "rank-biserial",
+      0.1986,
+      0.0
+    ],
+    [
+      "pdays",
+      "rank-biserial",
+      0.1813,
+      0.0
+    ],
+    [
+      "contact",
+      "Cramer's V",
+      0.1377,
+      0.0
+    ],
+    [
+      "job",
+      "Cramer's V",
+      0.1287,
+      0.0
+    ],
+    [
+      "balance",
+      "rank-biserial",
+      0.1265,
+      0.0004
+    ],
+    [
+      "campaign",
+      "rank-biserial",
+      -0.1195,
+      0.0005
+    ],
+    [
+      "housing",
+      "Cramer's V",
+      0.1101,
+      0.0
+    ],
+    [
+      "loan",
+      "Cramer's V",
+      0.073,
+      0.0002
+    ],
+    [
+      "marital",
+      "Cramer's V",
+      0.0654,
+      0.0066
+    ],
+    [
+      "education",
+      "Cramer's V",
+      0.0513,
+      0.3456
+    ],
+    [
+      "day",
+      "rank-biserial",
+      -0.0463,
+      1.0
+    ],
+    [
+      "age",
+      "rank-biserial",
+      0.0308,
+      1.0
+    ],
+    [
+      "default",
+      "Cramer's V",
+      0.0003,
+      1.0
+    ]
+  ],
+  "rate_poutcome": {
+    "failure": 0.129,
+    "other": 0.193,
+    "success": 0.657,
+    "unknown": 0.091
+  },
+  "rate_month": {
+    "apr": {
+      "mean": 0.17,
+      "size": 223
+    },
+    "aug": {
+      "mean": 0.126,
+      "size": 506
+    },
+    "dec": {
+      "mean": 0.438,
+      "size": 16
+    },
+    "feb": {
+      "mean": 0.164,
+      "size": 177
+    },
+    "jan": {
+      "mean": 0.098,
+      "size": 123
+    },
+    "jul": {
+      "mean": 0.091,
+      "size": 569
+    },
+    "jun": {
+      "mean": 0.102,
+      "size": 422
+    },
+    "mar": {
+      "mean": 0.459,
+      "size": 37
+    },
+    "may": {
+      "mean": 0.067,
+      "size": 1100
+    },
+    "nov": {
+      "mean": 0.099,
+      "size": 335
+    },
+    "oct": {
+      "mean": 0.523,
+      "size": 65
+    },
+    "sep": {
+      "mean": 0.326,
+      "size": 43
+    }
+  },
+  "max_spearman_pair": [
+    [
+      "pdays",
+      "previous"
+    ],
+    0.9853153394667372
+  ],
+  "cramers_v_month_contact": 0.516011619417762,
+  "cramers_v_poutcome_pdays_sentinel": 1.0,
+  "duration_rank_biserial": 0.6373154680381985,
+  "duration_rate_lowest_highest_decile": [
+    0.00267379679144385,
+    0.44751381215469616
+  ],
+  "duration_zero_or_tiny_lt10s_rate": 0.0,
+  "split": {
+    "train": 3616,
+    "test": 905,
+    "train_pos": 417,
+    "test_pos": 104
+  }
+}

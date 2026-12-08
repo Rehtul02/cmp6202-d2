@@ -1,0 +1,6 @@
+column,unknown_n,unknown_pct,rate_if_unknown,rate_if_known
+job,28,0.77,21.43,11.45
+education,150,4.15,10.67,11.57
+contact,1050,29.04,4.67,14.34
+poutcome,2947,81.5,9.09,22.27
+pdays (= -1),2947,81.5,9.09,22.27

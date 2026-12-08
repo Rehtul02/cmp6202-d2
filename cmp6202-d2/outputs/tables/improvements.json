@@ -1,0 +1,111 @@
+{
+  "vote_cv": {
+    "ap": [
+      0.3879096115434591,
+      0.04740560890716071
+    ],
+    "roc_auc": [
+      0.7490784871498438,
+      0.02677311347124677
+    ],
+    "capture20": [
+      0.5315930388219544,
+      0.04347100546919222
+    ]
+  },
+  "calibrated_cv": {
+    "ap": [
+      0.3807878044994463
+    ],
+    "brier": [
+      0.08748817912881643
+    ]
+  },
+  "brier_before_after": [
+    0.08890121620827113,
+    0.08916431404378396
+  ],
+  "mean_pred_before_after": [
+    0.12007682002421659,
+    0.12070682292303411,
+    0.11491712707182321
+  ],
+  "rows": [
+    {
+      "model": "Soft vote (LR+RF+HGB)",
+      "operating_point": "budget 20% (train OOF)",
+      "threshold": 0.1417,
+      "flagged_pct": 0.211,
+      "accuracy": 0.8,
+      "precision": 0.2984,
+      "recall": 0.5481,
+      "specificity": 0.8327,
+      "f1": 0.3864,
+      "ap": 0.3659,
+      "roc_auc": 0.7598,
+      "capture20": 0.5288,
+      "lift20": 2.6442,
+      "brier": 0.0883,
+      "TP": 57,
+      "FP": 134,
+      "FN": 47,
+      "TN": 667
+    },
+    {
+      "model": "Random Forest + isotonic calibration",
+      "operating_point": "budget 20% (train OOF)",
+      "threshold": 0.1373,
+      "flagged_pct": 0.2122,
+      "accuracy": 0.7989,
+      "precision": 0.2969,
+      "recall": 0.5481,
+      "specificity": 0.8315,
+      "f1": 0.3851,
+      "ap": 0.3578,
+      "roc_auc": 0.751,
+      "capture20": 0.5288,
+      "lift20": 2.6442,
+      "brier": 0.0892,
+      "TP": 57,
+      "FP": 135,
+      "FN": 47,
+      "TN": 666
+    }
+  ],
+  "error_profile": {
+    "missed subscribers (FN)": {
+      "n": 49.0,
+      "contact_unknown_%": 22.45,
+      "never_contacted_%": 87.76,
+      "poutcome_success_%": 0.0,
+      "month_may_%": 36.73,
+      "housing_loan_%": 63.27,
+      "median_balance": 701.0,
+      "median_campaign": 2.0,
+      "median_score": 0.09
+    },
+    "found subscribers (TP)": {
+      "n": 55.0,
+      "contact_unknown_%": 1.82,
+      "never_contacted_%": 47.27,
+      "poutcome_success_%": 32.73,
+      "month_may_%": 1.82,
+      "housing_loan_%": 27.27,
+      "median_balance": 1167.0,
+      "median_campaign": 1.0,
+      "median_score": 0.35
+    },
+    "false alarms (FP)": {
+      "n": 142.0,
+      "contact_unknown_%": 3.52,
+      "never_contacted_%": 61.27,
+      "poutcome_success_%": 8.45,
+      "month_may_%": 21.13,
+      "housing_loan_%": 42.96,
+      "median_balance": 1127.5,
+      "median_campaign": 2.0,
+      "median_score": 0.24
+    }
+  },
+  "threshold": 0.15687852154009282
+}

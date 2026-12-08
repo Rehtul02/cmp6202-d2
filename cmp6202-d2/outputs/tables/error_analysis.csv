@@ -1,0 +1,4 @@
+,n,contact_unknown_%,never_contacted_%,poutcome_success_%,month_may_%,housing_loan_%,median_balance,median_campaign,median_score
+missed subscribers (FN),49.0,22.45,87.76,0.0,36.73,63.27,701.0,2.0,0.09
+found subscribers (TP),55.0,1.82,47.27,32.73,1.82,27.27,1167.0,1.0,0.35
+false alarms (FP),142.0,3.52,61.27,8.45,21.13,42.96,1127.5,2.0,0.24

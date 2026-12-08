@@ -1,0 +1,22 @@
+{
+  "param_clean__unknown": {
+    "category": 0.3582,
+    "impute": 0.3577
+  },
+  "power": {
+    "none": 0.3573,
+    "yeo-johnson": 0.3582
+  },
+  "scaler": {
+    "RobustScaler": 0.358,
+    "StandardScaler": 0.3582
+  },
+  "param_clf__l1_ratio": {
+    "0.0": 0.3565,
+    "1.0": 0.3582
+  },
+  "param_clf__class_weight": {
+    "None": 0.3582,
+    "balanced": 0.3543
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "lr_grid": {
+    "param_clean__unknown": {
+      "category": 0.3582,
+      "impute": 0.3577
+    },
+    "power": {
+      "none": 0.3573,
+      "yeo-johnson": 0.3582
+    },
+    "scaler": {
+      "RobustScaler": 0.358,
+      "StandardScaler": 0.3582
+    },
+    "param_clf__l1_ratio": {
+      "0.0": 0.3565,
+      "1.0": 0.3582
+    },
+    "param_clf__class_weight": {
+      "None": 0.3582,
+      "balanced": 0.3543
+    }
+  },
+  "ablation": [
+    {
+      "model": "LR",
+      "variant": "Chosen pipeline (all fixes)",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3582,
+      "cv_ap_sd": 0.0473,
+      "cv_roc_auc": 0.7214,
+      "cv_capture20": 0.482,
+      "ap_diff_vs_chosen": 0.0,
+      "p_corrected": NaN
+    },
+    {
+      "model": "LR",
+      "variant": "Leaky: + call duration",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.5274,
+      "cv_ap_sd": 0.0525,
+      "cv_roc_auc": 0.8943,
+      "cv_capture20": 0.7379,
+      "ap_diff_vs_chosen": 0.1693,
+      "p_corrected": 0.0
+    },
+    {
+      "model": "LR",
+      "variant": "Sentinels not fixed (pdays -1, poutcome)",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3595,
+      "cv_ap_sd": 0.0474,
+      "cv_roc_auc": 0.7225,
+      "cv_capture20": 0.486,
+      "ap_diff_vs_chosen": 0.0013,
+      "p_corrected": 0.2873
+    },
+    {
+      "model": "LR",
+      "variant": "'unknown' imputed + indicator",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3577,
+      "cv_ap_sd": 0.0474,
+      "cv_roc_auc": 0.7212,
+      "cv_capture20": 0.4796,
+      "ap_diff_vs_chosen": -0.0005,
+      "p_corrected": 0.6489
+    },
+    {
+      "model": "LR",
+      "variant": "Listwise deletion of 'unknown' rows",
+      "train_rows_per_fold": 1968,
+      "cv_ap": 0.3156,
+      "cv_ap_sd": 0.0569,
+      "cv_roc_auc": 0.6756,
+      "cv_capture20": 0.4245,
+      "ap_diff_vs_chosen": -0.0426,
+      "p_corrected": 0.0025
+    },
+    {
+      "model": "LR",
+      "variant": "Yeo-Johnson off",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3573,
+      "cv_ap_sd": 0.0465,
+      "cv_roc_auc": 0.7225,
+      "cv_capture20": 0.486,
+      "ap_diff_vs_chosen": -0.0009,
+      "p_corrected": 0.7913
+    },
+    {
+      "model": "HGB",
+      "variant": "Chosen pipeline (all fixes)",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3731,
+      "cv_ap_sd": 0.0518,
+      "cv_roc_auc": 0.7381,
+      "cv_capture20": 0.5197,
+      "ap_diff_vs_chosen": 0.0,
+      "p_corrected": NaN
+    },
+    {
+      "model": "HGB",
+      "variant": "Leaky: + call duration",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.5507,
+      "cv_ap_sd": 0.0559,
+      "cv_roc_auc": 0.9015,
+      "cv_capture20": 0.7579,
+      "ap_diff_vs_chosen": 0.1775,
+      "p_corrected": 0.0
+    },
+    {
+      "model": "HGB",
+      "variant": "Sentinels not fixed (pdays -1, poutcome)",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.369,
+      "cv_ap_sd": 0.0497,
+      "cv_roc_auc": 0.7379,
+      "cv_capture20": 0.5133,
+      "ap_diff_vs_chosen": -0.0042,
+      "p_corrected": 0.5924
+    },
+    {
+      "model": "HGB",
+      "variant": "'unknown' imputed + indicator",
+      "train_rows_per_fold": 2892,
+      "cv_ap": 0.3734,
+      "cv_ap_sd": 0.052,
+      "cv_roc_auc": 0.7376,
+      "cv_capture20": 0.5149,
+      "ap_diff_vs_chosen": 0.0003,
+      "p_corrected": 0.9332
+    },
+    {
+      "model": "HGB",
+      "variant": "Listwise deletion of 'unknown' rows",
+      "train_rows_per_fold": 1968,
+      "cv_ap": 0.3165,
+      "cv_ap_sd": 0.0525,
+      "cv_roc_auc": 0.6972,
+      "cv_capture20": 0.4309,
+      "ap_diff_vs_chosen": -0.0566,
+      "p_corrected": 0.0001
+    }
+  ],
+  "nested_best": "Random Forest",
+  "nested_tests": [
+    {
+      "best": "Random Forest",
+      "vs": "Gradient Boosting (HGB)",
+      "mean_ap_diff": 0.008653852031037251,
+      "t": 0.6330723926204697,
+      "p": 0.5424358596403949
+    },
+    {
+      "best": "Random Forest",
+      "vs": "Logistic Regression",
+      "mean_ap_diff": 0.017496266974504376,
+      "t": 1.2418092014392228,
+      "p": 0.24569313410740318
+    },
+    {
+      "best": "Random Forest",
+      "vs": "k-Nearest Neighbours",
+      "mean_ap_diff": 0.06460455384402661,
+      "t": 3.871090555761724,
+      "p": 0.0037824675181073707
+    },
+    {
+      "best": "Random Forest",
+      "vs": "Decision Tree",
+      "mean_ap_diff": 0.06631110283292112,
+      "t": 3.498501550265488,
+      "p": 0.006739382838872272
+    }
+  ],
+  "nested": {
+    "Logistic Regression": {
+      "ap": [
+        0.3514864330518559,
+        0.029191256660505167
+      ],
+      "roc_auc": [
+        0.7199062065737238,
+        0.031209547051857467
+      ],
+      "capture20": [
+        0.4662937464142284,
+        0.043325355524337146
+      ]
+    },
+    "k-Nearest Neighbours": {
+      "ap": [
+        0.30437814618233366,
+        0.028091394679744038
+      ],
+      "roc_auc": [
+        0.6946151517609113,
+        0.02656161782155543
+      ],
+      "capture20": [
+        0.4626649454962708,
+        0.03940264289873511
+      ]
+    },
+    "Decision Tree": {
+      "ap": [
+        0.30267159719343917,
+        0.024994562897686635
+      ],
+      "roc_auc": [
+        0.6920116853262873,
+        0.025372439098661423
+      ],
+      "capture20": [
+        0.4485226620768789,
+        0.040301915393670784
+      ]
+    },
+    "Random Forest": {
+      "ap": [
+        0.3689827000263603,
+        0.023969800358274538
+      ],
+      "roc_auc": [
+        0.7437736538703159,
+        0.031139882628614335
+      ],
+      "capture20": [
+        0.5358433734939758,
+        0.034821218324831524
+      ]
+    },
+    "Gradient Boosting (HGB)": {
+      "ap": [
+        0.360328847995323,
+        0.027346261236090942
+      ],
+      "roc_auc": [
+        0.7301788154777897,
+        0.02388956887546054
+      ],
+      "capture20": [
+        0.5070998278829604,
+        0.04460309192981639
+      ]
+    }
+  },
+  "final_model": "Random Forest",
+  "final_threshold": 0.15687852154009282,
+  "final_test": {
+    "threshold": 0.15687852154009282,
+    "flagged_pct": 0.2176795580110497,
+    "accuracy": 0.7889502762430939,
+    "precision": 0.27918781725888325,
+    "recall": 0.5288461538461539,
+    "specificity": 0.8227215980024969,
+    "f1": 0.3654485049833887,
+    "ap": 0.35680704438993566,
+    "roc_auc": 0.754621626812638,
+    "capture20": 0.5192307692307693,
+    "lift20": 2.5961538461538463,
+    "brier": 0.08890121620827113,
+    "TP": 55.0,
+    "FP": 142.0,
+    "FN": 49.0,
+    "TN": 659.0
+  },
+  "final_ci": {
+    "ap": [
+      0.2741341502611808,
+      0.45323208277578003
+    ],
+    "roc_auc": [
+      0.7029970189305229,
+      0.8040219944120456
+    ],
+    "capture20": [
+      0.43137254901960786,
+      0.6057692307692307
+    ],
+    "recall": [
+      0.4343021561771562,
+      0.6216423055708769
+    ],
+    "precision": [
+      0.2200933014354067,
+      0.34196891191709844
+    ]
+  },
+  "mcnemar_final_vs_lr_budget": [
+    69,
+    60,
+    0.4813541052575654
+  ],
+  "lr_ci": {
+    "ap": [
+      0.2506709581242676,
+      0.4250043113541131
+    ],
+    "roc_auc": [
+      0.6807636147040453,
+      0.7851135851002585
+    ],
+    "capture20": [
+      0.4056540030596635,
+      0.5818331668331668
+    ],
+    "recall": [
+      0.42391304347826086,
+      0.6129032258064516
+    ],
+    "precision": [
+      0.20634920634920634,
+      0.32710705182667793
+    ]
+  },
+  "brier_test": {
+    "RF": 0.08890121620827113,
+    "HGB": 0.08834232051354243,
+    "LR": 0.09101252449331866,
+    "k-NN": 0.09355650906078858,
+    "Tree": 0.09849508398856278
+  },
+  "learning_curves": {
+    "RF": {
+      "sizes": [
+        289,
+        661,
+        1032,
+        1404,
+        1776,
+        2148,
+        2520,
+        2892
+      ],
+      "train": [
+        0.8381,
+        0.831,
+        0.8097,
+        0.8068,
+        0.7828,
+        0.7937,
+        0.7902,
+        0.7888
+      ],
+      "val": [
+        0.2937,
+        0.3427,
+        0.354,
+        0.3613,
+        0.3724,
+        0.378,
+        0.378,
+        0.3803
+      ]
+    },
+    "LR": {
+      "sizes": [
+        289,
+        661,
+        1032,
+        1404,
+        1776,
+        2148,
+        2520,
+        2892
+      ],
+      "train": [
+        0.5297,
+        0.473,
+        0.4091,
+        0.4024,
+        0.3962,
+        0.4066,
+        0.4057,
+        0.3929
+      ],
+      "val": [
+        0.287,
+        0.3236,
+        0.3313,
+        0.3502,
+        0.3565,
+        0.3523,
+        0.3566,
+        0.36
+      ]
+    }
+  },
+  "importance": [
+    [
+      "poutcome",
+      0.2323,
+      0.1263,
+      0.0111
+    ],
+    [
+      "month",
+      0.2083,
+      0.0502,
+      0.0072
+    ],
+    [
+      "pdays",
+      0.0721,
+      0.032,
+      0.0056
+    ],
+    [
+      "contact",
+      0.1347,
+      0.031,
+      0.0078
+    ],
+    [
+      "age",
+      0.1481,
+      0.013,
+      0.0063
+    ],
+    [
+      "housing",
+      0.0552,
+      0.0093,
+      0.0087
+    ],
+    [
+      "previous",
+      0.0231,
+      0.0065,
+      0.004
+    ],
+    [
+      "balance",
+      0.166,
+      0.0041,
+      0.0066
+    ],
+    [
+      "loan",
+      0.0183,
+      0.0016,
+      0.0024
+    ],
+    [
+      "job",
+      0.0751,
+      0.0008,
+      0.0081
+    ],
+    [
+      "day",
+      0.1155,
+      0.0005,
+      0.0064
+    ],
+    [
+      "default",
+      0.002,
+      -0.0003,
+      0.0003
+    ],
+    [
+      "education",
+      0.0458,
+      -0.0004,
+      0.0024
+    ],
+    [
+      "campaign",
+      0.0528,
+      -0.0009,
+      0.0038
+    ],
+    [
+      "marital",
+      0.0936,
+      -0.0062,
+      0.006
+    ]
+  ],
+  "lr_n_features": 51,
+  "lr_n_nonzero": 37,
+  "lr_top_coefs": {
+    "poutcome_success": 1.837,
+    "month_oct": 1.366,
+    "contact_unknown": -0.994,
+    "month_mar": 0.939,
+    "month_jan": -0.872,
+    "loan_yes": -0.576,
+    "month_nov": -0.572,
+    "job_retired": 0.567
+  },
+  "test_n": 905,
+  "test_pos": 104
+}
